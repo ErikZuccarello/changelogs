@@ -1,3 +1,9 @@
+## Versione 5.1.7
+- Aggiunto filtro per consegne con stato chat WhatsApp "da leggere"
+- Raggruppamento dei filtri consegne in menu con indicatori
+
+
+
 ## Versione 5.1.6
 - Aggiunto indicatore "da leggere" su consegna per nuovi messaggi WhatsApp ricevuti
 - Aggiunto numero etichette sul campo importo della consegna
