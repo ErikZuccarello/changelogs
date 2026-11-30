@@ -1,3 +1,9 @@
+## Versione 5.2.0
+- Aggiunta sezione Gestione App
+- Fixes generali
+
+
+
 ## Versione 5.1.7
 - Aggiunto filtro per consegne con stato chat WhatsApp "da leggere"
 - Raggruppamento dei filtri consegne in menu con indicatori
