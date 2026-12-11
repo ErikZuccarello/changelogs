@@ -1,3 +1,9 @@
+## Versione 5.2.1
+- Nuovo design etichette di spedizione
+- Fixes generali
+
+
+
 ## Versione 5.2.0
 - Aggiunta sezione Gestione App
 - Fixes generali
