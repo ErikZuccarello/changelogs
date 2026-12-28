@@ -1,3 +1,9 @@
+## Versione 5.2.2
+- Aggiunti log di stampa
+- TryFix BPAC 64bit
+
+
+
 ## Versione 5.2.1
 - Nuovo design etichette di spedizione
 - Fixes generali
