@@ -1,3 +1,9 @@
+## Versione 5.2.3
+- Aggiunta diagnostica stampa
+- Rimozione Brother BPAC per stampa etichette indipendente
+
+
+
 ## Versione 5.2.2
 - Aggiunti log di stampa
 - TryFix BPAC 64bit
