@@ -1,4 +1,4 @@
-## Versione 5.2.3
+## Versione 5.3.0
 - Aggiunta diagnostica stampa
 - Rimozione Brother BPAC per stampa etichette indipendente
 
