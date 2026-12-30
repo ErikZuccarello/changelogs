@@ -1,4 +1,4 @@
-## Versione 5.3.0
+## Versione 5.3.1
 - Fix formato carta rotolo continuo per stampante Brother QL-700
 - Fix dettagli log di stampa
 
