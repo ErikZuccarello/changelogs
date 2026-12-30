@@ -1,4 +1,10 @@
 ## Versione 5.3.0
+- Fix formato carta rotolo continuo per stampante Brother QL-700
+- Fix dettagli log di stampa
+
+
+
+## Versione 5.3.0
 - Aggiunta diagnostica stampa
 - Aggiunta stampa etichette indipendente da Brother BPAC
 
