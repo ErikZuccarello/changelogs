@@ -1,3 +1,9 @@
+## Versione 5.3.2
+- Fix layout etichette consegne
+- Fixes generali
+
+
+
 ## Versione 5.3.1
 - Fix formato carta rotolo continuo per stampante Brother QL-700
 - Fix dettagli log di stampa
